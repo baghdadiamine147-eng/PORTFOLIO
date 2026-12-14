@@ -1,68 +1,191 @@
+
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Amine Baghdadi</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Accueil - Amine Baghdadi</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personnel -->
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h1>Amine Baghdadi</h1>
-        <nav>
-            <a href="index.html">Accueil</a>
-            
-            <a href="index.html#projets">Projets</a>
-            <a href="contact.html">Contact</a>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="index.html">
+                    Amine Baghdadi
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="projects.html">Projets</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
         </nav>
     </header>
 
-     <section>
-        <h2>Bienvenue sur mon portfolio</h2>
+    <main class="container">
 
-        <img src="PHOTO.jpg" alt="Photo de Amine" class="ma-photo">
+        <!-- Présentation -->
+        <section class="presentation my-5">
+            <div class="row align-items-center g-4">
 
-        <p>
-            Bonjour, je m'appelle Amine Baghdadi.
-            Je suis étudiant en informatique et passionné
-            par les nouvelles technologies.
-        </p>
+                <div class="col-md-4 text-center">
+                    <img src="assets/images/PHOTO.jpg"
+                         alt="Photo de Amine Baghdadi"
+                         class="img-fluid rounded-circle photo-profil">
+                </div>
 
-        <p>
-            Je m'intéresse au développement web,
-            à l'intelligence artificielle et à l'informatique.
-        </p>
-    </section>
+                <div class="col-md-8">
+                    <h1 class="fw-bold">Bienvenue sur mon portfolio</h1>
 
-    <section>
-        <h2>À propos de moi</h2>
+                    <h3 class="sous-titre mb-3">Étudiant en informatique</h3>
 
-        <p>
-            Je suis un étudiant sérieux, motivé et curieux.
-            J'aime apprendre de nouvelles choses et développer
-            mes compétences informatiques.
-        </p>
-    </section>
+                    <p>
+                        Bonjour, je m'appelle Amine Baghdadi.
+                        Je suis étudiant en informatique et passionné
+                        par les nouvelles technologies.
+                    </p>
 
-    <section>
-        <h2>Mes compétences</h2>
+                    <p>
+                        Je m'intéresse au développement web,
+                        à l'intelligence artificielle et à la programmation.
+                        Je souhaite développer mes compétences et réaliser
+                        de nouveaux projets.
+                    </p>
 
-        <ul>
-            <li>HTML et CSS</li>
-            <li>Visual Studio Code</li>
-            <li>Microsoft Word et PowerPoint</li>
-            <li>Utilisation d'Internet</li>
-            <li>Connaissances en intelligence artificielle</li>
-            <li>Travail en équipe</li>
-            <li>Organisation et sérieux</li>
-        </ul>
-    </section>
+                    <a href="projects.html" class="btn btn-primary mt-2">
+                        Découvrir mes projets
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section class="my-5">
+            <h2 class="section-title text-center mb-4">À propos de moi</h2>
+
+            <div class="info-box">
+                <p>
+                    Je suis un étudiant sérieux, motivé et curieux.
+                    J'aime apprendre de nouvelles choses, découvrir
+                    les technologies et améliorer mes connaissances
+                    dans le domaine informatique.
+                </p>
+
+                <p>
+                    Mon objectif est de progresser dans le développement
+                    informatique et l'intelligence artificielle.
+                </p>
+            </div>
+        </section>
+
+        <!-- Formation -->
+        <section class="my-5">
+            <h2 class="section-title text-center mb-4">
+                Mon parcours académique
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <article class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title">Formation en informatique</h3>
+                            <p class="card-text">
+                                Études supérieures en informatique à ECE Paris.
+                            </p>
+                            <ul>
+                                <li>Algorithmique</li>
+                                <li>Programmation en C</li>
+                                <li>Développement web</li>
+                                <li>Intelligence artificielle</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title">Mes objectifs</h3>
+                            <p>
+                                Développer mes connaissances et acquérir
+                                de l'expérience dans le domaine informatique.
+                            </p>
+                            <ul>
+                                <li>Créer des sites web</li>
+                                <li>Apprendre de nouveaux langages</li>
+                                <li>Réaliser des projets informatiques</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section class="my-5">
+            <h2 class="section-title text-center mb-4">Mes compétences</h2>
+
+            <div class="info-box">
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul>
+                            <li>HTML et CSS</li>
+                            <li>Visual Studio Code</li>
+                            <li>Programmation en C</li>
+                            <li>Algorithmique</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6">
+                        <ul>
+                            <li>Microsoft Word et PowerPoint</li>
+                            <li>Connaissances en intelligence artificielle</li>
+                            <li>Travail en équipe</li>
+                            <li>Organisation et sérieux</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
     <footer>
         <p>© 2026 Amine Baghdadi - Tous droits réservés</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
